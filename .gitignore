@@ -1,0 +1,10 @@
+# Start from a closed list. Add source paths explicitly when extending the release.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/pyproject.toml
+!/neo_grasp/
+!/neo_grasp/*.py
+!/tests/
+!/tests/test_*.py
